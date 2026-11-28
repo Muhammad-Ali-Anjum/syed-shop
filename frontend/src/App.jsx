@@ -33,32 +33,57 @@
 // export default App;
 
 
-import React from 'react'
+// import React from 'react'
 
 // let name="syeed "
 // let age=12;
-let obj={
-  name:"syeed",
-  age:20,
-  class:12,
-  section:"A"
-}
-let {name, age,clas,section}=obj;
+// let obj={
+//   name:"syeed",
+//   age:20,
+//   class:12,
+//   section:"A"
+// }
+// let {name, age,clas,section}=obj;
 
+
+// function App() {
+//   return (
+//     <>
+//     <h1>Name {name}</h1>
+//     <p>age {age}</p>
+//     <h2>Personal Inforamtion</h2>
+//     <p>name {name}</p>
+//     <p>Age {age}</p>
+//     <p>class {clas}</p>
+//     <p>Setion {section}</p>
+
+//     </>
+//   )
+// }
+
+// export default App
+import React from 'react'
 
 function App() {
-  return (
-    <>
-    <h1>Name {name}</h1>
-    <p>age {age}</p>
-    <h2>Personal Inforamtion</h2>
-    <p>name {name}</p>
-    <p>Age {age}</p>
-    <p>class {clas}</p>
-    <p>Setion {section}</p>
-
-    </>
+  let toys = [
+    {
+      image:'',
+      name:'cactus',
+      order: 'order Now'
+    }
+  ]
+    return (
+    <div className='main-shop'>
+  <div className='toys'>
+    {
+      toys.map((toy) => (
+      <img src={toy.image} alt={toy.name} className='toy-image'>
+        <h3 key={toy.name}>Name {toy.name}</h3>
+      )
+    )
+    }
+    </div>      
+    </div>
   )
 }
-
 export default App
