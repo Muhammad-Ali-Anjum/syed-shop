@@ -31,14 +31,15 @@ function App() {
 
   return (
     <>
-    <div className='flex-row gap-10'>
+    <div className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6'>
           <div className='w-90 bg-amber-300'>
             {toys.map((toy) => (
               <div key={toy.name} className='toy-card'>
                 <img src={toy.image} alt={toy.name} className='w-90 h-70' />
                 <h3 className='text-2xl font-bold text-blue-500'>Name: {toy.name}</h3>
                 <p>{toy.abouts}</p>
-                <button className='text-18 font-bold text-shadow-amber-950 pl-20 pr-20 pb-1 pt-1 ml-13'>{toy.order}</button>
+                {/* <button className='text-18 font-bold pl-20 pr-20 pb-1 pt-1 ml-13'>{toy.order}</button> */}
+                <a href="#" className='text-18 font-bold pl-20 pr-20 pb-1 pt-1 ml-13'>{toy.order}</a>
               </div>
             ))}
           </div>
